@@ -5,7 +5,7 @@ labels: ["bug", "needs triage"]
 body:
   - type: markdown
     attributes:
-      value: Thanks for playing the beta. The more exact you are, the faster it gets fixed.
+      value: Thanks for playing. The more exact you are, the faster it gets fixed.
   - type: textarea
     id: what
     attributes:
@@ -63,9 +63,9 @@ body:
   - type: input
     id: build
     attributes:
-      label: Beta build
-      description: TestFlight shows it under the game's name, like 0.1 (12).
-      placeholder: "0.1 (12)"
+      label: Game version
+      description: On the game's App Store page, under Version History.
+      placeholder: "1.0"
   - type: textarea
     id: media
     attributes:
