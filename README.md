@@ -1,12 +1,12 @@
 # Sol Egress beta
 
-Sol Egress is a calm, demanding game for iPhone and iPad. You are a black hole, born in the Big Bang, and you grow across five epochs of cosmic history by feeding on whatever the universe has made so far.
+Sol Egress is a calm, demanding game, coming soon to iPhone and iPad as a free beta. You are a black hole, born in the Big Bang, and you grow across five epochs of cosmic history by feeding on whatever the universe has made so far.
 
-This is where players report what they find in the beta. The game's code is not here.
+**The beta hasn't opened yet.** When it does, this is where players report what they find. The game's code is not here.
 
 ## Report something
 
-Open a [new issue](../../issues/new/choose) and pick the form that fits:
+Once you're playing, open a [new issue](../../issues/new/choose) and pick the form that fits:
 
 - **Something broke**: a crash, a freeze, something that looks or sounds wrong.
 - **Too hard, too easy, or unfair**: a stage that stopped you, bored you, or ended you in a way that didn't feel earned.
