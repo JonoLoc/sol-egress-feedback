@@ -1,0 +1,73 @@
+name: Something broke
+description: A crash, a freeze, something that looks or sounds wrong.
+title: "Bug: "
+labels: ["bug", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for playing the beta. The more exact you are, the faster it gets fixed.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen again?
+      placeholder: |
+        1. Start Epoch II, Supernovae
+        2. Pulse as the first star bursts
+        3. ...
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where in the game?
+      options:
+        - Title, menus or settings
+        - The opening
+        - Epoch I · Primordial Plasma
+        - Epoch II · First Light
+        - Epoch III · The Hungry Dark
+        - Epoch IV · Galactic Core
+        - Epoch V · The Cosmic Web
+        - The ending
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: stage
+    attributes:
+      label: Stage and phase
+      description: Shown at the top left while you play, and on the pause screen.
+      placeholder: "Jets, phase 2"
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often?
+      options:
+        - Every time
+        - Sometimes
+        - Once
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and system version
+      placeholder: "iPhone 16, iOS 26.1"
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Beta build
+      description: TestFlight shows it under the game's name, like 0.1 (12).
+      placeholder: "0.1 (12)"
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshot or screen recording
+      description: Drag files here. A recording of the few seconds before it went wrong helps most.

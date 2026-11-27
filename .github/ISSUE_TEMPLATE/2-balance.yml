@@ -1,0 +1,47 @@
+name: Too hard, too easy, or unfair
+description: A stage that stopped you, bored you, or ended you in a way that didn't feel earned.
+title: "Balance: "
+labels: ["balance", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: Sol Egress is meant to be hard to finish, and every loss should feel like yours. Tell us where it isn't.
+  - type: input
+    id: stage
+    attributes:
+      label: Stage and phase
+      placeholder: "The pack, phase 4"
+    validations:
+      required: true
+  - type: dropdown
+    id: feel
+    attributes:
+      label: How did it feel?
+      options:
+        - Too hard, and I gave up
+        - Hard, but unfair (I couldn't see it coming)
+        - Hard in a good way
+        - Too easy
+        - Too long
+        - I didn't understand what it wanted
+    validations:
+      required: true
+  - type: input
+    id: tries
+    attributes:
+      label: Roughly how many tries?
+  - type: textarea
+    id: story
+    attributes:
+      label: What happened?
+      description: What ended you, or what you'd change.
+    validations:
+      required: true
+  - type: dropdown
+    id: controls
+    attributes:
+      label: Steering
+      options:
+        - Point (the default)
+        - Something from Settings → Experiments
+        - Not sure

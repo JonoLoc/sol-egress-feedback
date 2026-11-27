@@ -1,0 +1,23 @@
+name: An idea
+description: A stage, a mechanic, a sound, anything you'd like to see.
+title: "Idea: "
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would it make better?
+  - type: dropdown
+    id: platform
+    attributes:
+      label: You play on
+      options:
+        - iPhone
+        - iPad
+        - Waiting for Android
