@@ -1,6 +1,6 @@
 # Sol Egress: reports and feedback
 
-Sol Egress is a calm, demanding game, coming soon to the App Store, free, for iPhone and iPad. You are a black hole, born in the Big Bang, and you grow across five epochs of cosmic history by feeding on whatever the universe has made so far.
+Sol Egress is a calm, demanding game, coming soon to the App Store and Google Play, free, for iPhone, iPad and Android. You are a black hole, born in the Big Bang, and you grow across six epochs of cosmic history by feeding on whatever the universe has made so far.
 
 **The game isn't out yet.** When it is, this is where players report what they find. The game's code is not here.
 
@@ -11,7 +11,7 @@ Once you're playing, open a [new issue](../../issues/new/choose) and pick the fo
 - **Something broke**: a crash, a freeze, something that looks or sounds wrong.
 - **Too hard, too easy, or unfair**: a stage that stopped you, bored you, or ended you in a way that didn't feel earned.
 - **An idea**: a stage, a mechanic, a sound.
-- **Android interest**: tell us your phone, so the Android version covers it.
+- **Android interest**: tell us your phone or tablet, so the Android version covers it.
 
 Before you report, [search the open issues](../../issues) in case it's already there.
 
